@@ -1,0 +1,91 @@
+/* 1. Reseteo de márgenes y configuración de caja global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. Variables de diseño (Colores de la guía de Frontend Mentor) */
+:root {
+  --white: hwb(0 100% 0%);
+  --light-gray: hsl(212, 45%, 89%);
+  --grayish-blue: hsl(220, 15%, 55%);
+  --dark-blue: hsl(218, 44%, 22%);
+}
+
+/* 3. Estilos del cuerpo y centrado absoluto con Flexbox */
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--light-gray);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1.25rem;
+}
+
+/* 4. Contenedor principal */
+.container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 5. Estructura de la tarjeta */
+.qr-card {
+  background-color: var(--white);
+  padding: 1rem;
+  border-radius: 1.25rem;
+  max-width: 320px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* 6. Optimización de la imagen */
+.qr-image {
+  width: 100%;
+  height: auto;
+  border-radius: 0.625rem;
+  display: block;
+}
+
+/* 7. Bloque de textos */
+.card-content {
+  padding: 1.5rem 0.5rem 1rem 0.5rem;
+}
+
+.card-content h1 {
+  color: var(--dark-blue);
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 1rem;
+}
+
+.card-content p {
+  color: var(--grayish-blue);
+  font-size: 0.9375rem;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* 8. Estilos del pie de página */
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+  color: var(--dark-blue);
+  margin-top: auto;
+  padding: 1rem 0;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.attribution a:hover {
+  text-decoration: underline;
+}
